@@ -1,4 +1,4 @@
-## How to insert a new painting
+## How to insert new paintings
 
 To insert a new painting to the catalogue you have to fill the form. The fields must be compiled as follows:
 
